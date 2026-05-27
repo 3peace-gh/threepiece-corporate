@@ -9,6 +9,7 @@ const navigation = [
   { name: "サービス", href: "/services" },
   { name: "ニュース", href: "/news" },
   { name: "採用情報", href: "/recruit" },
+  { name: "スタンプ", href: "/stickers" },
   { name: "お問い合わせ", href: "/contact" },
 ];
 
